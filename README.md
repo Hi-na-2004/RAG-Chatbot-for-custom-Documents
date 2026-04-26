@@ -1,5 +1,9 @@
 # RAG Chatbot for Custom Documents (Python + Groq)
 
+<img width="1876" height="851" alt="Screenshot 2026-04-26 221400" src="https://github.com/user-attachments/assets/2f634b3f-8a83-4db9-83d9-83fef5ef4043" />
+<img width="1907" height="886" alt="Screenshot 2026-04-26 221632" src="https://github.com/user-attachments/assets/379342dc-6da4-49e9-a95e-16df15c57848" />
+
+
 A resume-ready end-to-end Retrieval-Augmented Generation (RAG) chatbot built with Python.  
 It supports two interaction modes:
 
