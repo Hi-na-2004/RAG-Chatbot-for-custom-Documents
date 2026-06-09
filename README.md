@@ -4,29 +4,98 @@
 <img width="1907" height="886" alt="Screenshot 2026-04-26 221632" src="https://github.com/user-attachments/assets/379342dc-6da4-49e9-a95e-16df15c57848" />
 
 
-A resume-ready end-to-end Retrieval-Augmented Generation (RAG) chatbot built with Python.  
-It supports two interaction modes:
+> ⚡ A Retrieval-Augmented Generation (RAG) system focused on **retrieval quality, traceability, and ML experimentation**, not just chatbot responses.
 
-- **General Chat Mode**: regular conversational LLM responses.
-- **Document QA Mode**: answers grounded in user-provided documents via semantic retrieval.
-- **Streamlit Web UI**: interactive chat interface with upload + index controls.
+---
 
-## Features
+## 📌 Overview
 
-- Document ingestion pipeline for `.txt`, `.md`, `.pdf`, and `.docx`
-- Text chunking with overlap for better retrieval quality
-- Local embeddings using a free sentence-transformer model
-- FAISS vector database for fast semantic search
-- Groq API integration for low-latency LLM responses
-- Source-aware answers in doc mode (shows retrieved source files)
+This project implements an end-to-end **Retrieval-Augmented Generation (RAG) system** in Python that allows users to query custom documents using natural language.
 
-## Tech Stack
+Unlike basic chatbot systems, this project emphasizes:
 
-- **LLM API**: Groq (`llama-3.1-8b-instant` default)
-- **Embeddings**: `sentence-transformers/all-MiniLM-L6-v2`
-- **Vector DB**: FAISS
-- **Framework**: LangChain components for loading/splitting/vector ops
-- **Language**: Python 3.10+
+- Retrieval quality over response generation
+- Chunk-level traceability
+- Experiment-friendly ML pipeline design
+- Configurable embeddings and chunking strategies
+
+---
+
+## 🧠 Key Features
+
+- 📄 Multi-format document ingestion (`.txt`, `.md`, `.pdf`, `.docx`)
+- ✂️ Configurable text chunking with overlap
+- 🔎 FAISS-based semantic vector search
+- 🎯 MMR (Maximum Marginal Relevance) for diverse retrieval
+- 🧾 Chunk-level metadata tracking (source file + chunk ID)
+- 🤖 Groq LLM integration for fast inference
+- 📚 Source-grounded response generation
+
+---
+
+## ⚙️ System Architecture
+
+Documents
+↓
+Document Loader
+↓
+Text Chunking (configurable size + overlap)
+↓
+Embedding Model (HuggingFace)
+↓
+FAISS Vector Database
+↓
+Retriever (MMR optimized)
+↓
+LLM (Groq)
+↓
+Final Answer + Sources
+
+
+---
+
+## 🧪 ML Engineering Focus
+
+This project is designed with an ML system mindset:
+
+- Retrieval-first design (not just generation)
+- Experiment-ready architecture
+- Chunk-level observability
+- Configurable embedding models
+- Debuggable retrieval pipeline
+
+---
+
+## 🚀 Retrieval Strategy
+
+- Dense vector search using FAISS
+- Maximum Marginal Relevance (MMR) for diversity
+- Configurable `k` and `fetch_k`
+- Optional retrieval debugging mode
+
+---
+
+## 📊 What Makes This Project Different
+
+Compared to a basic RAG chatbot:
+
+- Reduces redundant chunks using MMR
+- Adds chunk-level metadata tracking
+- Supports retrieval inspection and debugging
+- Designed for experimentation (chunk size, embeddings)
+- Modular architecture for research extension
+
+---
+
+## 🧰 Tech Stack
+
+- **LLM API:** Groq (`llama-3.1-8b-instant`)
+- **Embeddings:** sentence-transformers (configurable)
+- **Vector DB:** FAISS
+- **Framework:** LangChain components for loading/splitting/vector ops
+- **Language:** Python 3.10+
+
+---
 
 ## Project Structure
 
