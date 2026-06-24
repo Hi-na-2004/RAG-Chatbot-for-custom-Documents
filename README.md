@@ -172,7 +172,7 @@ In the sidebar:
 - Click **Build Index**
 - Chat in **Document QA** or **General Chat** mode
 
-## Resume Bullets (You Can Use)
+## Resume Bullets 
 
 - Built an end-to-end Retrieval-Augmented Generation (RAG) chatbot in Python that enables users to query custom documents in natural language.
 - Implemented a document ingestion + embedding pipeline (`txt/md/pdf/docx`) and stored vectors in FAISS for semantic retrieval.
